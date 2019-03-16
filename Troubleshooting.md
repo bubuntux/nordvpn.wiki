@@ -1,0 +1,4 @@
+### Authentication issues
+1. Check for spelling and typos.
+2. Make sure user and password are properly set, execute `docker exec 'container_name' cat /vpn/auth` while the container is running.
+3. Make sure special characters such as `$` are properly escaped (surrendered by single quotes `'pa$$word'` or replace it with `pa\$\$word` ).

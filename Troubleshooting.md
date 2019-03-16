@@ -4,4 +4,5 @@
 3. Make sure special characters such as `$` are properly escaped (surrendered by single quotes `'pa$$word'` or replace it with `pa\$\$word` ).
 
 ### Others
-1. Remove variable environments one by one until you find the one with the issue.
+1. Are you using the latest version? (remove existing container and docker pull before recreating the container)
+2. Remove variable environments one by one until you find the one with the issue.

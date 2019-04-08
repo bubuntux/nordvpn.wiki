@@ -1,3 +1,7 @@
+### Review logs for errors
+`docker logs container_name` 
+Since the container will loop trying to connect infinitely you may need to stop the container so you can analyze the logs better.
+
 ### Authentication issues
 1. Check for spelling and typos.
 2. Make sure user and password are properly set, execute `docker exec 'container_name' cat /vpn/auth` while the container is running.
@@ -5,4 +9,4 @@
 
 ### Others
 1. Are you using the latest version? (remove existing container and docker pull before recreating the container)
-2. Remove variable environments one by one until you find the one with the issue.
+2. Remove variable environments one by one until you find the one with the issue and add it into the bug description.

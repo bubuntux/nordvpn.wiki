@@ -7,6 +7,9 @@ Since the container will loop trying to connect infinitely you may need to stop 
 2. Make sure user and password are properly set, execute `docker exec 'container_name' cat /vpn/auth` while the container is running.
 3. Make sure special characters such as `$` are properly escaped (surrendered by single quotes `'pa$$word'` or replace it with `pa\$\$word` ).
 
+### Docker-compose
+1. Make sure you have network_mode: bridge  
+
 ### Others
 1. Are you using the latest version? (remove existing container and docker pull before recreating the container)
 2. Remove variable environments one by one until you find the one with the issue and add it into the bug description.

@@ -1,3 +1,7 @@
+### If recently updated
+Fallback to prev version, make sure that the issue is only happening on latest vestion.
+If recently updated to nordvpn-bin version (with wireguard capabilities) you can fallback to openvpn version `bubuntux/nordvpn:openvpn`
+
 ### Review logs for errors
 `docker logs container_name` 
 Since the container will loop trying to connect infinitely you may need to stop the container so you can analyze the logs better.

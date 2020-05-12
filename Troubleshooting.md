@@ -13,6 +13,13 @@ Since the container will loop trying to connect infinitely you may need to stop 
 
 ### Docker-compose
 1. Make sure you have network_mode: bridge  
+2. Some ubuntu versions have a [kernel bug](https://github.com/bubuntux/nordvpn/issues/76) that can be fixed adding 
+```
+ulimits: # set these to unlimited
+    memlock:
+      soft: -1
+      hard: -1
+```
 
 ### Others
 1. Are you using the latest version? (remove existing container and docker pull before recreating the container)

@@ -21,6 +21,9 @@ ulimits: # set these to unlimited
       hard: -1
 ```
 
+### NordLynx doesn't connect
+try adding `--sysctl net.ipv4.conf.eth0.rp_filter=2` check [issue #75](https://github.com/bubuntux/nordvpn/issues/75#issuecomment-633662924)
+
 ### Others
 1. Are you using the latest version? (remove existing container and docker pull before recreating the container)
 2. Remove variable environments one by one until you find the one with the issue and add it into the bug description.

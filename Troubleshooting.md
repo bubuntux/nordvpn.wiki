@@ -9,6 +9,7 @@ Since the container will loop trying to connect infinitely you may need to stop 
 ### Authentication issues
 1. Check for spelling and typos.
 2. Make sure special characters such as `$` are properly escaped (surrendered by single quotes `'pa$$word'` or replace it with `pa\$\$word` ).
+3. Change your password!!! #227
 
 ### Docker-compose
 1. Try adding network_mode: bridge  

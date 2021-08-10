@@ -8,7 +8,7 @@ Since the container will loop trying to connect infinitely you may need to stop 
 
 ### Authentication issues
 1. Check for spelling and typos.
-2. Review the host firewall
+2. [Review the host firewall](https://github.com/bubuntux/nordvpn/discussions/232)
 3. Make sure special characters such as `$` are properly escaped (surrendered by single quotes `'pa$$word'` or replace it with `pa\$\$word` ).
 4. [Change your password!](https://github.com/bubuntux/nordvpn/issues/227)
 
